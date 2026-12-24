@@ -38,15 +38,6 @@
       padding-right: max(8px, env(safe-area-inset-right));
     }
 
-    body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at top, #1e293b 0%, #0f172a 55%, #020617 100%);
-      color: #f8fafc;
-      min-height: 100dvh;
-      margin: 0;
-      overflow-x: hidden;
-    }
-
     /* Board Outer Frame */
     .board-frame {
       background: linear-gradient(145deg, #d97706, #92400e 45%, #b45309 100%);
@@ -482,13 +473,6 @@
       </div>
     </div>
 
-    <!-- Bottom Turn Bar with Single Interactive Dice -->
-    <div class="w-full max-w-[600px] bg-slate-900/90 border border-slate-700/80 rounded-2xl px-4 py-3 flex items-center justify-between gap-3 shadow-2xl backdrop-blur">
-      <div class="flex items-center gap-3 min-w-0">
-        <div id="turnBadgeDot" class="w-4 h-4 rounded-full bg-red-500 ring-4 ring-red-500/30 shrink-0"></div>
-        <div class="min-w-0">
-          <div id="turnTitle" class="text-sm sm:text-base font-bold text-white truncate">Player 1's Turn</div>
-          <div id="turnHint" class="text-xs text-amber-300 truncate">Tap dice to roll!</div>
     <!-- Compact Bottom Turn Bar (no duplicate dice) -->
     <div class="w-full max-w-[600px] bg-slate-900/90 border border-slate-700/80 rounded-2xl px-4 py-3 flex items-center justify-between gap-3 shadow-2xl backdrop-blur">
       <div class="flex items-center gap-3 min-w-0">
